@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Auth System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="dashboard-card fade-in">
+
+        <div class="dashboard-header">
+
+            <div class="profile">
+
+                <div class="avatar">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div>
+                    <h1 id="welcomeText">
+                        Welcome!
+                    </h1>
+
+                    <p class="subtitle">
+                        You are successfully logged in.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="dashboard-content">
+
+            <div class="info-box">
+
+                <i class="fa-solid fa-user"></i>
+
+                <div>
+
+                    <span>Username</span>
+
+                    <h3 id="displayUsername">
+                        Loading...
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <div class="info-box">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <div>
+
+                    <span>Email</span>
+
+                    <h3 id="displayEmail">
+                        Loading...
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="dashboard-footer">
+
+            <button id="logoutBtn" class="btn logout-btn">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="utils.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>

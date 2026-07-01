@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <title>Modern Calculator</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <main class="calculator">
+
+        
+        <header class="calc-header">
+
+    <h1>Calculator</h1>
+
+    <div class="header-buttons">
+
+        <button
+            id="historyToggle"
+            class="history-btn"
+            title="History">
+            📜
+        </button>
+
+        <button
+            id="themeToggle"
+            class="theme-btn"
+            title="Theme">
+            🌙
+        </button>
+
+    </div>
+
+</header>
+
+        
+        <section class="display">
+
+            
+            <p id="expression" class="expression">
+                0
+            </p>
+
+            
+            <h2 id="result" class="result">
+                0
+            </h2>
+
+        </section>
+
+        
+        <section class="button-grid">
+
+            
+            <button class="btn clear" data-value="C">C</button>
+            <button class="btn backspace" data-value="DEL">⌫</button>
+            <button class="btn operator" data-value="%">%</button>
+            <button class="btn operator" data-value="/">÷</button>
+
+            
+            <button class="btn number" data-value="7">7</button>
+            <button class="btn number" data-value="8">8</button>
+            <button class="btn number" data-value="9">9</button>
+            <button class="btn operator" data-value="*">×</button>
+
+            
+            <button class="btn number" data-value="4">4</button>
+            <button class="btn number" data-value="5">5</button>
+            <button class="btn number" data-value="6">6</button>
+            <button class="btn operator" data-value="-">−</button>
+
+            
+            <button class="btn number" data-value="1">1</button>
+            <button class="btn number" data-value="2">2</button>
+            <button class="btn number" data-value="3">3</button>
+            <button class="btn operator" data-value="+">+</button>
+
+            
+            <button class="btn" data-value="sign">±</button>
+            <button class="btn number" data-value="0">0</button>
+            <button class="btn decimal" data-value=".">.</button>
+            <button class="btn equals" data-value="=">=</button>
+
+        </section>
+
+    </main>
+
+    
+    <aside class="history-panel">
+
+        <div class="history-header">
+
+            <h2>History</h2>
+
+            <button
+                id="clearHistory"
+                class="history-clear">
+                Clear
+            </button>
+
+        </div>
+
+        
+        <div id="historyList" class="history-list">
+
+            <p class="empty-history">
+                No calculations yet.
+            </p>
+
+        </div>
+
+    </aside>
+
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

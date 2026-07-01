@@ -1,0 +1,580 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#2563eb,#4f46e5);
+
+    padding:20px;
+
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card,
+.dashboard-card{
+
+    width:100%;
+    max-width:430px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(14px);
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    animation:fadeIn .8s ease;
+
+}
+
+/* ========================= */
+
+.dashboard-card{
+
+    max-width:600px;
+
+}
+
+/* ========================= */
+
+h1{
+
+    text-align:center;
+    color:#fff;
+    margin-bottom:8px;
+    font-size:30px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+    color:#ecf0f1;
+    margin-bottom:30px;
+
+}
+
+/* =========================
+   INPUT GROUP
+========================= */
+
+.input-group{
+
+    margin-bottom:22px;
+
+}
+
+.input-group label{
+
+    color:white;
+    display:block;
+    margin-bottom:8px;
+    font-size:15px;
+
+}
+
+/* ========================= */
+
+.input-box{
+
+    display:flex;
+    align-items:center;
+
+    background:white;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    border:2px solid transparent;
+
+    transition:.3s;
+
+}
+
+.input-box:focus-within{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 8px rgba(37,99,235,.35);
+
+}
+
+/* ========================= */
+
+.input-box i:first-child{
+
+    padding:15px;
+    color:#666;
+
+}
+
+/* ========================= */
+
+.input-box input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    font-size:15px;
+
+    padding:15px 8px;
+
+}
+
+/* ========================= */
+
+.togglePassword{
+
+    cursor:pointer;
+
+    padding:15px;
+
+    color:#777;
+
+    transition:.3s;
+
+}
+
+.togglePassword:hover{
+
+    color:#2563eb;
+
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn{
+
+    width:100%;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:15px;
+
+    font-size:16px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.btn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+/* ========================= */
+
+.btn:disabled{
+
+    opacity:.6;
+    cursor:not-allowed;
+
+}
+
+/* =========================
+   LINKS
+========================= */
+
+.bottom-text{
+
+    text-align:center;
+
+    margin-top:22px;
+
+    color:white;
+
+}
+
+.bottom-text a{
+
+    color:#fff;
+
+    font-weight:bold;
+
+    text-decoration:none;
+
+}
+
+.bottom-text a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* =========================
+   ALERT
+========================= */
+
+#alertBox{
+
+    display:none;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+    font-weight:500;
+
+}
+
+/* Success */
+
+.alert-success{
+
+    display:block !important;
+
+    background:#d4edda;
+
+    color:#155724;
+
+}
+
+/* Error */
+
+.alert-error{
+
+    display:block !important;
+
+    background:#f8d7da;
+
+    color:#721c24;
+
+}
+
+/* =========================
+   PASSWORD STRENGTH
+========================= */
+
+.strength{
+
+    width:100%;
+
+    height:7px;
+
+    background:#d6d6d6;
+
+    margin-top:12px;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+#strengthBar{
+
+    width:0%;
+
+    height:100%;
+
+    transition:.4s;
+
+    background:red;
+
+}
+
+#strengthText{
+
+    display:block;
+
+    color:white;
+
+    margin-top:8px;
+
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard-header{
+
+    margin-bottom:35px;
+
+}
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+/* ========================= */
+
+.avatar{
+
+    width:75px;
+
+    height:75px;
+
+    border-radius:50%;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:32px;
+
+    color:#2563eb;
+
+}
+
+/* ========================= */
+
+.dashboard-content{
+
+    display:grid;
+
+    gap:18px;
+
+    margin:25px 0;
+
+}
+
+/* ========================= */
+
+.info-box{
+
+    background:white;
+
+    border-radius:14px;
+
+    padding:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.info-box i{
+
+    font-size:26px;
+
+    color:#2563eb;
+
+}
+
+.info-box span{
+
+    color:#777;
+
+    font-size:14px;
+
+}
+
+.info-box h3{
+
+    color:#222;
+
+    margin-top:4px;
+
+}
+
+/* ========================= */
+
+.dashboard-footer{
+
+    margin-top:20px;
+
+}
+
+.logout-btn{
+
+    background:#dc2626;
+
+}
+
+.logout-btn:hover{
+
+    background:#b91c1c;
+
+}
+
+/* =========================
+   LOADING
+========================= */
+
+.loading{
+
+    position:relative;
+
+    color:transparent !important;
+
+}
+
+.loading::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:18px;
+    height:18px;
+
+    border:3px solid white;
+
+    border-top-color:transparent;
+
+    border-radius:50%;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    animation:spin .8s linear infinite;
+
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+.fade-in{
+
+    animation:fadeIn .8s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes spin{
+
+    to{
+
+        transform:translate(-50%,-50%) rotate(360deg);
+
+    }
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:600px){
+
+.card,
+.dashboard-card{
+
+    padding:25px;
+
+}
+
+h1{
+
+    font-size:26px;
+
+}
+
+.profile{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.avatar{
+
+    width:65px;
+    height:65px;
+
+}
+
+.info-box{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+}
